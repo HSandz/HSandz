@@ -18,7 +18,7 @@ I study Information Systems at VNU-UET in Hanoi. At the Data Science and Knowled
 I developed MemFolio to track how facts change over time and link each version to the original conversation. On MedMemoryBench, it answered <strong>72%</strong> of time-related questions correctly, compared with <strong>43%</strong> for the strongest baseline.
 </samp></p>
 
-<p><samp><strong>Accepted for the AAMAS 2027 Proceedings · Main Track</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/memfolio">Method and results ↗</a></samp></p>
+<p><samp><strong>AAMAS 2027 Proceedings</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/memfolio">Method and results ↗</a></samp></p>
 
 <h3><samp><a href="https://github.com/HSandz/MARCO">MARCO ↗</a> · Co-first author</samp></h3>
 
@@ -26,7 +26,7 @@ I developed MemFolio to track how facts change over time and link each version t
 I implemented and tested a way to assign language models to agents based on their roles. Compared with MACRec, MARCO used <strong>52.63% fewer input tokens</strong> on MovieLens and <strong>20% fewer</strong> on Amazon Beauty. It scored higher on 9 of 10 ranking metrics.
 </samp></p>
 
-<p><samp><strong>Accepted for the SOICT 2026 Proceedings</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/marco">Method and results ↗</a></samp></p>
+<p><samp><strong>SOICT 2026 Proceedings</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/marco">Method and results ↗</a></samp></p>
 
 <h2><samp>Selected projects</samp></h2>
 
