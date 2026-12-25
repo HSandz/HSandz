@@ -1,7 +1,8 @@
 <h1><samp>Hoang-San Le</samp></h1>
 
 <p><samp>
-I study Information Systems at VNU-UET in Hanoi. At the Data Science and Knowledge Technology Laboratory, I research memory for AI agents and efficient multi-agent recommendation.
+AI research / software engineering<br>
+Agent memory, efficient multi-agent systems, and recommendation.
 </samp></p>
 
 <p><samp>
@@ -10,46 +11,46 @@ I study Information Systems at VNU-UET in Hanoi. At the Data Science and Knowled
 <a href="https://www.linkedin.com/in/sanlehoang/">LinkedIn ↗</a>
 </samp></p>
 
-<h2><samp>Research</samp></h2>
+<h2><samp>🔬 Research</samp></h2>
 
-<h3><samp><a href="https://github.com/HSandz/UET-MemFolio">MemFolio ↗</a> · First author</samp></h3>
-
-<p><samp>
-I developed MemFolio to track how facts change over time and link each version to the original conversation. On MedMemoryBench, it answered <strong>72%</strong> of time-related questions correctly, compared with <strong>43%</strong> for the strongest baseline.
-</samp></p>
-
-<p><samp><strong>AAMAS 2027 Proceedings</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/memfolio">Method and results ↗</a></samp></p>
-
-<h3><samp><a href="https://github.com/HSandz/MARCO">MARCO ↗</a> · Co-first author</samp></h3>
+<h3><samp><a href="https://github.com/HSandz/UET-MemFolio">MemFolio ↗</a></samp></h3>
 
 <p><samp>
-I implemented and tested a way to assign language models to agents based on their roles. Compared with MACRec, MARCO used <strong>52.63% fewer input tokens</strong> on MovieLens and <strong>20% fewer</strong> on Amazon Beauty. It scored higher on 9 of 10 ranking metrics.
+Agent memory that tracks changing facts and links them to the original dialogue.
 </samp></p>
 
-<p><samp><strong>SOICT 2026 Proceedings</strong> &nbsp; / &nbsp; <a href="https://hoangsanle.vercel.app/marco">Method and results ↗</a></samp></p>
+<p><a href="https://hoangsanle.vercel.app/memfolio"><img src="https://img.shields.io/badge/AAMAS%202027-Proceedings-238636?style=flat-square&amp;labelColor=30363D" height="20" alt="AAMAS 2027 Proceedings"></a> &nbsp; <samp>First author</samp></p>
 
-<h2><samp>Selected projects</samp></h2>
+<h3><samp><a href="https://github.com/HSandz/MARCO">MARCO ↗</a></samp></h3>
+
+<p><samp>
+Role-aware model allocation for multi-agent recommendation with fewer tokens.
+</samp></p>
+
+<p><a href="https://hoangsanle.vercel.app/marco"><img src="https://img.shields.io/badge/SOICT%202026-Proceedings-238636?style=flat-square&amp;labelColor=30363D" height="20" alt="SOICT 2026 Proceedings"></a> &nbsp; <samp>Co-first author</samp></p>
+
+<h2><samp>🛠️ Projects</samp></h2>
 
 <table>
 <tr>
 <th align="left"><samp>Project</samp></th>
-<th align="left"><samp>My contribution</samp></th>
+<th align="left"><samp>What it does</samp></th>
 </tr>
 <tr>
-<td valign="top"><samp><a href="https://github.com/HSandz/EggBeauty"><strong>Egg Beauty ↗</strong></a></samp></td>
-<td><samp>Built a Next.js storefront on Magento and integrated LightGCN recommendations, a Gemini shopping assistant and SePay payments.</samp></td>
+<td valign="top"><samp><a href="https://github.com/HSandz/EggBeauty"><strong>🥚 Egg Beauty ↗</strong></a></samp></td>
+<td><samp>Commerce platform with AI recommendations and a RAG chatbot.<br>Next.js / Magento / Python / Docker</samp></td>
 </tr>
 <tr>
-<td valign="top"><samp><a href="https://github.com/HSandz/DPCT"><strong>Relief Coordination (DPCT) ↗</strong></a></samp></td>
-<td><samp>Designed the workflows, database schema and APIs for a prototype that connects requests on a map with volunteers and warehouse supplies.</samp></td>
+<td valign="top"><samp><a href="https://github.com/HSandz/DPCT"><strong>🗺️ DPCT ↗</strong></a></samp></td>
+<td><samp>Map-based relief coordination for requests, volunteers, and resources.<br>TypeScript / Fastify / PostgreSQL / PostGIS</samp></td>
 </tr>
 <tr>
-<td valign="top"><samp><a href="https://github.com/minhtran1015/BookStore"><strong>Enterprise Bookstore ↗</strong></a></samp></td>
-<td><samp>Worked with my team to build a React bookstore backed by Spring Boot microservices, deploy it on Kubernetes and monitor it with Prometheus and Grafana.</samp></td>
+<td valign="top"><samp><a href="https://github.com/minhtran1015/BookStore"><strong>📚 BookStore ↗</strong></a></samp></td>
+<td><samp>Online bookstore with separate catalog, order and payment services.<br>React / Spring Boot / Docker / Kubernetes</samp></td>
 </tr>
 </table>
 
-<h2><samp>Toolbox</samp></h2>
+<h2><samp>🧰 Toolbox</samp></h2>
 
 <p><samp>
 <img src="https://cdn.simpleicons.org/python/3776AB" width="16" height="16" alt=""> Python &nbsp; / &nbsp;
